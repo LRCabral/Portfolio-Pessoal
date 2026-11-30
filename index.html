@@ -3,78 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Rodolfo Cabral, estudante de Ciência da Computação na CESAR School.">
+    <meta name="theme-color" content="#0D1117">
     <link rel="stylesheet" href="./style.css">
-    <title>Portfólio Profissonal | Rodolfo Cabral</title>
+    <script src="./script.js" defer></script>
+    <title>Portfólio Profissional | Rodolfo Cabral</title>
 </head>
-
 <body>
-    <nav class="navegacao">
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <div class="progresso-scroll" aria-hidden="true">
+        <span id="barra-progresso"></span>
+    </div>
+
+    <nav class="navegacao" aria-label="Navegação principal">
         <ul class="menu">
-            <li>
-                <a href="#inicio">Início</a>
-            </li>
-            <li>
-                <a href="#sobre">Sobre</a>
-            </li>
-            <li>
-                <a href="#projetos">Projetos</a>
-            </li>
-            <li>
-                <a href="#contato">Contato</a>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li class="menu-tema">
+                <label for="theme-select" class="sr-only">Tema do site</label>
+                <select id="theme-select" class="seletor-tema">
+                    <option value="system">Padrão do sistema</option>
+                    <option value="dark">Tema escuro</option>
+                    <option value="light">Tema claro</option>
+                </select>
             </li>
         </ul>
     </nav>
 
-    <main id="inicio" class="cabecalho">
-        <div>
+    <header id="inicio" class="cabecalho">
+        <div class="cabecalho-conteudo">
             <img src="./assets/rodolfo.jpeg" alt="Foto de Rodolfo Cabral" class="foto-perfil">
             <h1>Rodolfo Cabral</h1>
             <p>Estudante de Ciência da Computação</p>
         </div>
+    </header>
+
+    <main id="conteudo">
+        <section id="sobre" class="sobre" aria-labelledby="sobre-titulo">
+            <h2 class="sobre-titulo" id="sobre-titulo">Sobre Mim</h2>
+            <div class="sobre-caixa">
+                <p class="sobre-paragrafo">Olá! Meu nome é Luiz Rodolfo Cabral e sou estudante de Ciência da Computação na CESAR School. Atualmente, estou cursando o primeiro período e desenvolvendo minha base em Python, JavaScript, HTML, CSS e Arduino. Tenho interesse em novas tecnologias e desenvolvimento de software, além de curiosidade por áreas como Cibersegurança e Machine Learning.</p>
+            </div>
+        </section>
+
+        <section id="projetos" class="projetos" aria-labelledby="projetos-titulo">
+            <h2 class="projetos-titulo" id="projetos-titulo">Meus Projetos</h2>
+            <div class="projetos-caixa">
+                <article class="projetos-caixinha">
+                    <img src="./assets/alo-recife.jpeg" alt="Imagem representativa do projeto Alô Recife" class="projetos-imagem">
+                    <h3 class="nome-projeto">Alô Recife</h3>
+                    <p class="descricao-projeto">Experiência interativa de turismo que recomenda destinos no Recife de acordo com as preferências dos visitantes, facilitando a descoberta de passeios pela cidade.</p>
+                    <button class="projeto-detalhes-btn" type="button" data-projeto="alo-recife" aria-haspopup="dialog" aria-controls="modal-projeto">Ver detalhes</button>
+                </article>
+
+                <article class="projetos-caixinha">
+                    <img src="./assets/echoes-of-the-tower.jpeg" alt="Ilustração provisória do jogo Echoes of the Tower" class="projetos-imagem">
+                    <h3 class="nome-projeto">Echoes of the Tower</h3>
+                    <p class="descricao-projeto">Jogo de aventura e plataforma desenvolvido com Bitsy. Com o hack Bitsy Gravity, a protagonista enfrenta desafios ao subir uma torre misteriosa.</p>
+                    <button class="projeto-detalhes-btn" type="button" data-projeto="echoes-of-the-tower" aria-haspopup="dialog" aria-controls="modal-projeto">Ver detalhes</button>
+                </article>
+
+                <article class="projetos-caixinha">
+                    <img src="./assets/sentinelalog.jpeg" alt="Imagem representativa do projeto SentinelaLog" class="projetos-imagem">
+                    <h3 class="nome-projeto">SentinelaLog</h3>
+                    <p class="descricao-projeto">Sistema em Python para uma escola fictícia, com gerenciamento de informações por diferentes perfis de usuários e registro de tentativas suspeitas de login.</p>
+                    <button class="projeto-detalhes-btn" type="button" data-projeto="sentinelalog" aria-haspopup="dialog" aria-controls="modal-projeto">Ver detalhes</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="contato" aria-labelledby="contato-titulo">
+            <h2 class="contato-titulo" id="contato-titulo">Contato</h2>
+            <div class="contato-caixa">
+                <p class="contato-paragrafo">Quer conhecer mais sobre meus projetos ou entrar em contato? Me encontre nas plataformas abaixo!</p>
+                <div class="contato-links">
+                    <a href="https://www.linkedin.com/in/rodolfo-cabral-067985451/" target="_blank" rel="noopener noreferrer" class="contato-botao">LinkedIn</a>
+                    <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer" class="contato-botao">GitHub</a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <section id="sobre" class="sobre">
-        <h2 class="sobre-titulo">Sobre Mim</h2>
-        <div class="sobre-caixa">
-            <p class="sobre-paragrafo">Olá! Meu nome é Luiz Rodolfo Rodolfo Cabral e sou estudante de Ciência da Computação. Atualmente cursando o primeiro período, estou desenvolvendo minha base em Python, JavaScript, HTML5, CSS3 e Arduíno. Sou apaixonado por novas tecnologias e desenvolvimento de software, além de ter interesse nas áreas de Cibersegurança e Machine Learning.</p>
+    <aside class="spotify-widget is-collapsed" id="spotify-widget" aria-label="Player do Spotify">
+        <button id="spotify-toggle" class="spotify-toggle" type="button" aria-expanded="false" aria-controls="spotify-player">🎧 Ouvir trilha sonora</button>
+        <div class="spotify-player" id="spotify-player">
+            <iframe title="Player incorporado do Spotify" src="https://open.spotify.com/embed/album/26A68nUfZ08rQSrwjSdcR5?utm_source=generator" width="100%" height="352" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         </div>
-    </section>
+    </aside>
 
-    <section id="projetos" class="projetos">
-        <h2 class="projetos-titulo">Meus Projetos</h2>
-        <div class="projetos-caixa">
-            <div class="projetos-caixinha">
-                <img src="./assets/alo-recife.jpeg" alt="Projeto Alo Recife" class="projetos-imagem">
-                <h3 class="nome-projeto">Alo Recife</h3>
-                <p class="descricao-projeto">Projeto desenvolvido para a disciplina de Projetos, buscando uma solução fígital para a cidade do Recife. O Alô Recife vem para facilitar o acesso à informações turisticas atualizadas e confiáveis, em que, após o usuário responder algumas breves perguntas, ele recebe o que seria o seu passeio ideal. Sendo uma ótima opção para turistas e moradores nativos.</p>
+    <dialog class="modal-projeto" id="modal-projeto" aria-labelledby="modal-titulo" aria-describedby="modal-descricao">
+        <div class="modal-conteudo">
+            <button class="modal-fechar" id="fechar-modal" type="button" aria-label="Fechar janela">&times;</button>
+            <p class="modal-etiqueta">Projeto acadêmico · 1º período</p>
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-descricao" class="modal-descricao"></p>
+            <div class="modal-contribuicao">
+                <h3>Minha participação</h3>
+                <p id="modal-contribuicao-texto"></p>
             </div>
-
-            <div class="projetos-caixinha">
-                <img src="./assets/echoes-of-the-tower.jpeg" alt="Projeto Echoes Of The Tower" class="projetos-imagem">
-                <h3 class="nome-projeto">Echoes Of The Tower</h3>
-                <p class="descricao-projeto">Projeto desenvolvido para a disciplina de Introdução à Computação, sendo um jogo No-Code criado pelo Bitsy Tuxedo. Após o hack Bitsy Gravity ter sido aplicado, Echoes Of The Tower tornou-se um jogo de plataforma e aventura em que a protagonista deve passar por uma serie de desafios dentro de uma torre enquanto chega ao topo para encarar uma sombra de seu passádo.</p>
+            <div class="modal-tecnologias-area">
+                <h3>Tecnologias e ferramentas</h3>
+                <ul id="modal-tecnologias"></ul>
             </div>
-
-            <div class="projetos-caixinha">
-                <img src="./assets/sentinelalog.jpeg" alt="Projeto SentinelaLog" class="projetos-imagem">
-                <h3 class="nome-projeto">SentinelaLog</h3>
-                <p class="descricao-projeto">Projeto desenvolvido para a disciplina de Fundamentos de Programação, abordando elementos de Cibersegurança e a criação de um CRUD. O SentinelaLog consistia em criar um sistema de segurança para uma escola fictícia, registrando tentativas de login suspeitas e de invasão. Além disso, em grupo, tivemos de criar um sistema funcional de consulta de informações para alunos, professores e administradores.</p>
-            </div>
+            <a id="modal-repositorio" class="modal-repositorio" href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
         </div>
-    </section>
-
-    
-    <section id="contato" class="contato">
-        <h2 class="contato-titulo">Contato</h2>
-
-        <div class="contato-caixa">
-            <p class="contato-paragrafo">Quer conhecer mais sobre meus projetos ou entrar em contato? Me encontre nas plataformas abaixo!</p>
-
-            <div class="contato-links">
-                <a href="https://www.linkedin.com/in/luiz-rodolfo-cabral/" target="_blank" rel="noopener noreferrer" class="contato-botao">LinkedIn</a>
-                <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer" class="contato-botao">GitHub</a>
-            </div>
-        </div>
-    </section>
+    </dialog>
 </body>
 </html>
