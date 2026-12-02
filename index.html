@@ -3,31 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio pessoal de Rodolfo Cabral, estudante de Ciência da Computação na CESAR School.">
+    <meta name="description" content="Portfólio pessoal de Rodolfo Cabral, estudante de Ciência da Computação na CESAR School." data-i18n-content="desc.site">
     <meta name="theme-color" content="#0D1117">
     <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
-    <title>Portfólio Profissional | Rodolfo Cabral</title>
+    <title data-i18n="titulo.inicio">Portfólio Profissional | Rodolfo Cabral</title>
 </head>
 <body>
-    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+    <a class="pular-conteudo" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
-    <div class="progresso-scroll" aria-hidden="true">
-        <span id="barra-progresso"></span>
-    </div>
-
-    <nav class="navegacao" aria-label="Navegação principal">
+    <nav class="navegacao" aria-label="Navegação principal" data-i18n-aria="nav.label">
         <ul class="menu">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#projetos">Projetos</a></li>
-            <li><a href="#contato">Contato</a></li>
+            <li><a href="index.html" aria-current="page" data-i18n="nav.inicio">Início</a></li>
+            <li><a href="sobre.html" data-i18n="nav.sobre">Sobre</a></li>
+            <li><a href="projetos.html" data-i18n="nav.projetos">Projetos</a></li>
+            <li><a href="contato.html" data-i18n="nav.contato">Contato</a></li>
             <li class="menu-tema">
-                <label for="theme-select" class="sr-only">Tema do site</label>
+                <label for="theme-select" class="sr-only" data-i18n="tema.label">Tema do site</label>
                 <select id="theme-select" class="seletor-tema">
-                    <option value="system">Padrão do sistema</option>
-                    <option value="dark">Tema escuro</option>
-                    <option value="light">Tema claro</option>
+                    <option value="system" data-i18n="tema.system">Padrão do sistema</option>
+                    <option value="dark" data-i18n="tema.dark">Tema escuro</option>
+                    <option value="light" data-i18n="tema.light">Tema claro</option>
+                </select>
+            </li>
+            <li class="menu-tema">
+                <label for="lang-select" class="sr-only" data-i18n="idioma.label">Idioma do site</label>
+                <select id="lang-select" class="seletor-tema">
+                    <option value="pt">🇧🇷 Português</option>
+                    <option value="en">🇺🇸 English</option>
                 </select>
             </li>
         </ul>
@@ -35,81 +38,69 @@
 
     <header id="inicio" class="cabecalho">
         <div class="cabecalho-conteudo">
-            <img src="./assets/rodolfo.jpeg" alt="Foto de Rodolfo Cabral" class="foto-perfil">
+            <img src="./assets/rodolfo.jpeg" alt="Foto de Rodolfo Cabral" data-i18n-alt="foto.alt" class="foto-perfil">
             <h1>Rodolfo Cabral</h1>
-            <p>Estudante de Ciência da Computação</p>
+            <p class="cargo" data-i18n="hero.cargo">Estudante de Ciência da Computação</p>
+            <p class="escola" data-i18n="hero.escola">CESAR School · 1º período</p>
+            <p class="intro" data-i18n="hero.intro">Estou construindo minha base em programação e explorando áreas como desenvolvimento de software, cibersegurança e machine learning.</p>
+            <div class="hero-acoes">
+                <a class="botao botao-primario" href="projetos.html" data-i18n="hero.btnProjetos">Ver projetos</a>
+                <a class="botao botao-secundario" href="contato.html" data-i18n="hero.btnContato">Falar comigo</a>
+            </div>
         </div>
     </header>
 
     <main id="conteudo">
-        <section id="sobre" class="sobre" aria-labelledby="sobre-titulo">
-            <h2 class="sobre-titulo" id="sobre-titulo">Sobre Mim</h2>
-            <div class="sobre-caixa">
-                <p class="sobre-paragrafo">Olá! Meu nome é Luiz Rodolfo Cabral e sou estudante de Ciência da Computação na CESAR School. Atualmente, estou cursando o primeiro período e desenvolvendo minha base em Python, JavaScript, HTML, CSS e Arduino. Tenho interesse em novas tecnologias e desenvolvimento de software, além de curiosidade por áreas como Cibersegurança e Machine Learning.</p>
+        <section class="secao" aria-labelledby="explorar-titulo">
+            <h2 class="titulo-secao" id="explorar-titulo" data-i18n="home.explore">Explore o portfólio</h2>
+            <div class="grade-cards">
+                <a class="card-link" href="sobre.html">
+                    <h3 data-i18n="home.c1.t">Sobre mim</h3>
+                    <p data-i18n="home.c1.d">Minha formação, conhecimentos e os assuntos que despertam minha curiosidade.</p>
+                    <span class="card-seta" data-i18n="home.c1.l">Conhecer →</span>
+                </a>
+                <a class="card-link" href="projetos.html">
+                    <h3 data-i18n="home.c2.t">Projetos</h3>
+                    <p data-i18n="home.c2.d">Projetos acadêmicos individuais e em grupo, com minha participação em cada um.</p>
+                    <span class="card-seta" data-i18n="home.c2.l">Ver projetos →</span>
+                </a>
+                <a class="card-link" href="contato.html">
+                    <h3 data-i18n="home.c3.t">Contato</h3>
+                    <p data-i18n="home.c3.d">Encontre-me no LinkedIn e no GitHub para conversar ou acompanhar meu código.</p>
+                    <span class="card-seta" data-i18n="home.c3.l">Entrar em contato →</span>
+                </a>
             </div>
         </section>
 
-        <section id="projetos" class="projetos" aria-labelledby="projetos-titulo">
-            <h2 class="projetos-titulo" id="projetos-titulo">Meus Projetos</h2>
-            <div class="projetos-caixa">
-                <article class="projetos-caixinha">
-                    <img src="./assets/alo-recife.jpeg" alt="Imagem representativa do projeto Alô Recife" class="projetos-imagem">
+        <section class="secao" aria-labelledby="tec-titulo">
+            <h2 class="titulo-secao" id="tec-titulo" data-i18n="home.tec">Tecnologias em foco</h2>
+            <ul class="chips">
+                <li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Arduino</li>
+            </ul>
+        </section>
+
+        <section class="secao" aria-labelledby="destaque-titulo">
+            <h2 class="titulo-secao" id="destaque-titulo" data-i18n="home.destaque">Projeto em destaque</h2>
+            <article class="destaque-projeto">
+                <img src="./assets/alo-recife.jpeg" alt="Imagem representativa do projeto Alô Recife" data-i18n-alt="proj.alo.alt" class="destaque-imagem">
+                <div class="destaque-texto">
                     <h3 class="nome-projeto">Alô Recife</h3>
-                    <p class="descricao-projeto">Experiência interativa de turismo que recomenda destinos no Recife de acordo com as preferências dos visitantes, facilitando a descoberta de passeios pela cidade.</p>
-                    <button class="projeto-detalhes-btn" type="button" data-projeto="alo-recife" aria-haspopup="dialog" aria-controls="modal-projeto">Ver detalhes</button>
-                </article>
-
-                <article class="projetos-caixinha">
-                    <img src="./assets/echoes-of-the-tower.jpeg" alt="Ilustração provisória do jogo Echoes of the Tower" class="projetos-imagem">
-                    <h3 class="nome-projeto">Echoes of the Tower</h3>
-                    <p class="descricao-projeto">Jogo de aventura e plataforma desenvolvido com Bitsy. Com o hack Bitsy Gravity, a protagonista enfrenta desafios ao subir uma torre misteriosa.</p>
-                    <button class="projeto-detalhes-btn" type="button" data-projeto="echoes-of-the-tower" aria-haspopup="dialog" aria-controls="modal-projeto">Ver detalhes</button>
-                </article>
-
-                <article class="projetos-caixinha">
-                    <img src="./assets/sentinelalog.jpeg" alt="Imagem representativa do projeto SentinelaLog" class="projetos-imagem">
-                    <h3 class="nome-projeto">SentinelaLog</h3>
-                    <p class="descricao-projeto">Sistema em Python para uma escola fictícia, com gerenciamento de informações por diferentes perfis de usuários e registro de tentativas suspeitas de login.</p>
-                    <button class="projeto-detalhes-btn" type="button" data-projeto="sentinelalog" aria-haspopup="dialog" aria-controls="modal-projeto">Ver detalhes</button>
-                </article>
-            </div>
-        </section>
-
-        <section id="contato" class="contato" aria-labelledby="contato-titulo">
-            <h2 class="contato-titulo" id="contato-titulo">Contato</h2>
-            <div class="contato-caixa">
-                <p class="contato-paragrafo">Quer conhecer mais sobre meus projetos ou entrar em contato? Me encontre nas plataformas abaixo!</p>
-                <div class="contato-links">
-                    <a href="https://www.linkedin.com/in/rodolfo-cabral-067985451/" target="_blank" rel="noopener noreferrer" class="contato-botao">LinkedIn</a>
-                    <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer" class="contato-botao">GitHub</a>
+                    <p class="descricao-projeto" data-i18n="proj.alo.d">Experiência interativa de turismo que recomenda destinos no Recife de acordo com as preferências dos visitantes, facilitando a descoberta de passeios pela cidade.</p>
+                    <a class="botao botao-secundario" href="projetos.html" data-i18n="home.todos">Ver todos os projetos</a>
                 </div>
-            </div>
+            </article>
         </section>
     </main>
 
-    <aside class="spotify-widget is-collapsed" id="spotify-widget" aria-label="Player do Spotify">
+    <footer class="rodape">
+        <p data-i18n="footer.texto">© 2026 Rodolfo Cabral · Feito com HTML, CSS e JavaScript</p>
+    </footer>
+
+    <aside class="spotify-widget is-collapsed" id="spotify-widget" aria-label="Player do Spotify" data-i18n-aria="spotify.aria">
         <button id="spotify-toggle" class="spotify-toggle" type="button" aria-expanded="false" aria-controls="spotify-player">🎧 Ouvir trilha sonora</button>
         <div class="spotify-player" id="spotify-player">
-            <iframe title="Player incorporado do Spotify" src="https://open.spotify.com/embed/album/26A68nUfZ08rQSrwjSdcR5?utm_source=generator" height="352" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1q7P0cOIQ5ihmVK1M13NJ5?utm_source=generator&theme=0&si=dc200fa7840b4d4a" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         </div>
     </aside>
-
-    <dialog class="modal-projeto" id="modal-projeto" aria-labelledby="modal-titulo" aria-describedby="modal-descricao">
-        <div class="modal-conteudo">
-            <button class="modal-fechar" id="fechar-modal" type="button" aria-label="Fechar janela">&times;</button>
-            <p class="modal-etiqueta">Projeto acadêmico · 1º período</p>
-            <h2 id="modal-titulo">Detalhes do projeto</h2>
-            <p id="modal-descricao" class="modal-descricao"></p>
-            <div class="modal-contribuicao">
-                <h3>Minha participação</h3>
-                <p id="modal-contribuicao-texto"></p>
-            </div>
-            <div class="modal-tecnologias-area">
-                <h3>Tecnologias e ferramentas</h3>
-                <ul id="modal-tecnologias"></ul>
-            </div>
-            <a id="modal-repositorio" class="modal-repositorio" href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
-        </div>
-    </dialog>
 </body>
 </html>
