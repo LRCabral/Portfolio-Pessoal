@@ -23,23 +23,21 @@ O portfolio também será atualizado periodicamente com novos projetos e experi�
 
 ## Funcionalidades
 
-- Navegação entre as seções Início, Sobre, Projetos e Contato.
-- Alternância entre tema claro, tema escuro e preferência do sistema, com persistência da escolha no navegador.
-- Janelas de detalhes com descrição, participação individual, tecnologias e link do repositório de cada projeto.
-- Indicador de progresso da rolagem.
-- Player do Spotify recolhível e fixo na tela.
-- Layout responsivo para diferentes tamanhos de tela.
+- Navegação entre quatro páginas.
+- Alternância entre tema claro, escuro e padrão do sistema.
+- Seleção de idioma português/inglês.
+- Janelas interativas com detalhes dos projetos.
+- Player do Spotify recolhível.
+- Layout responsivo para diferentes dispositivos.
 
 ## Estrutura do portfólio
 
-O portfólio está organizado em uma única página com as seguintes seções:
+O site é organizado em quatro páginas HTML independentes:
 
-- **Início:** apresentação pessoal e formação acadêmica.
-- **Sobre mim:** trajetória, interesses e conhecimentos em desenvolvimento.
-- **Projetos:** seleção de projetos acadêmicos desenvolvidos durante o primeiro período.
-- **Contato:** links para meus perfis profissionais.
-
-> A estrutura de navegação poderá ser ampliada para páginas HTML independentes, conforme a orientação da disciplina.
+- **index.html:** apresentação inicial.
+- **sobre.html:** formação, conhecimentos e interesses.
+- **projetos.html:** projetos acadêmicos e detalhes das contribuições.
+- **contato.html:** links para meus perfis profissionais.
 
 ## Projetos acadêmicos
 
@@ -109,23 +107,21 @@ The portfolio will also be updated periodically with new projects and experience
 
 ## Features
 
-- Navigation between Home, About, Projects, and Contact sections.
-- Light theme, dark theme, and system preference, with the selected preference saved in the browser.
-- Project detail dialogs showing descriptions, individual contributions, technologies, and repository links.
-- Page scroll progress indicator.
-- Collapsible Spotify player fixed on the screen.
-- Responsive layout for different screen sizes.
+- Navigation between four pages.
+- Switching between light, dark, and system default themes.
+- Portuguese/English language selection.
+- Interactive windows with project details.
+- Collapsible Spotify player.
+- Responsive layout for different devices.
 
-## Portfolio structure
+## Portfolio Structure
 
-The portfolio is currently organized as a single page with the following sections:
+The site is organized into four independent HTML pages:
 
-- **Home:** personal introduction and academic background.
-- **About me:** background, interests, and development skills.
-- **Projects:** selected academic projects developed during the first semester.
-- **Contact:** links to my professional profiles.
-
-> The navigation structure may be expanded into separate HTML pages, depending on the course requirements and the instructor's guidance.
+- **index.html:** home/initial presentation.
+- **sobre.html:** education, skills, and interests.
+- **projetos.html:** academic projects and contribution details.
+- **contato.html:** links to my professional profiles.
 
 ## Academic projects
 
