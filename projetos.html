@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Rodolfo Cabral, estudante de Ciência da Computação na CESAR School." data-i18n-content="desc.site">
+    <meta name="theme-color" content="#0D1117">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title data-i18n="titulo.projetos">Projetos | Rodolfo Cabral</title>
+</head>
+<body>
+    <a class="pular-conteudo" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+    <nav class="navegacao" aria-label="Navegação principal" data-i18n-aria="nav.label">
+        <ul class="menu">
+            <li><a href="index.html" data-i18n="nav.inicio">Início</a></li>
+            <li><a href="sobre.html" data-i18n="nav.sobre">Sobre</a></li>
+            <li><a href="projetos.html" aria-current="page" data-i18n="nav.projetos">Projetos</a></li>
+            <li><a href="contato.html" data-i18n="nav.contato">Contato</a></li>
+            <li class="menu-tema">
+                <label for="theme-select" class="sr-only" data-i18n="tema.label">Tema do site</label>
+                <select id="theme-select" class="seletor-tema">
+                    <option value="system" data-i18n="tema.system">Padrão do sistema</option>
+                    <option value="dark" data-i18n="tema.dark">Tema escuro</option>
+                    <option value="light" data-i18n="tema.light">Tema claro</option>
+                </select>
+            </li>
+            <li class="menu-tema">
+                <label for="lang-select" class="sr-only" data-i18n="idioma.label">Idioma do site</label>
+                <select id="lang-select" class="seletor-tema">
+                    <option value="pt">🇧🇷 Português</option>
+                    <option value="en">🇺🇸 English</option>
+                </select>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="cabecalho-pagina">
+        <h1 data-i18n="pg.projetos.titulo">Meus Projetos</h1>
+        <p data-i18n="pg.projetos.sub">Projetos acadêmicos desenvolvidos no primeiro período, em atividades individuais e em grupo.</p>
+    </header>
+
+    <main id="conteudo">
+        <section class="secao" aria-labelledby="lista-titulo">
+            <h2 class="sr-only" id="lista-titulo" data-i18n="proj.lista">Lista de projetos</h2>
+            <div class="projetos-caixa">
+                <article class="projetos-caixinha">
+                    <img src="./assets/alo-recife.jpeg" alt="Imagem representativa do projeto Alô Recife" data-i18n-alt="proj.alo.alt" class="projetos-imagem">
+                    <h3 class="nome-projeto">Alô Recife</h3>
+                    <p class="descricao-projeto" data-i18n="proj.alo.d">Experiência interativa de turismo que recomenda destinos no Recife de acordo com as preferências dos visitantes, facilitando a descoberta de passeios pela cidade.</p>
+                    <button class="projeto-detalhes-btn" type="button" data-projeto="alo-recife" aria-haspopup="dialog" aria-controls="modal-projeto" data-i18n="proj.btn">Ver detalhes</button>
+                </article>
+                <article class="projetos-caixinha">
+                    <img src="./assets/echoes-of-the-tower.jpeg" alt="Ilustração provisória do jogo Echoes of the Tower" data-i18n-alt="proj.echoes.alt" class="projetos-imagem">
+                    <h3 class="nome-projeto">Echoes of the Tower</h3>
+                    <p class="descricao-projeto" data-i18n="proj.echoes.d">Jogo de aventura e plataforma desenvolvido com Bitsy. Com o hack Bitsy Gravity, a protagonista enfrenta desafios ao subir uma torre misteriosa.</p>
+                    <button class="projeto-detalhes-btn" type="button" data-projeto="echoes-of-the-tower" aria-haspopup="dialog" aria-controls="modal-projeto" data-i18n="proj.btn">Ver detalhes</button>
+                </article>
+                <article class="projetos-caixinha">
+                    <img src="./assets/sentinelalog.jpeg" alt="Imagem representativa do projeto SentinelaLog" data-i18n-alt="proj.sentinela.alt" class="projetos-imagem">
+                    <h3 class="nome-projeto">SentinelaLog</h3>
+                    <p class="descricao-projeto" data-i18n="proj.sentinela.d">Sistema em Python para uma escola fictícia, com gerenciamento de informações por diferentes perfis de usuários e registro de tentativas suspeitas de login.</p>
+                    <button class="projeto-detalhes-btn" type="button" data-projeto="sentinelalog" aria-haspopup="dialog" aria-controls="modal-projeto" data-i18n="proj.btn">Ver detalhes</button>
+                </article>
+                <article class="projetos-caixinha projeto-vazio">
+                    <h3 class="nome-projeto" data-i18n="proj.mais.t">Mais projetos em breve</h3>
+                    <p class="descricao-projeto" data-i18n="proj.mais.d">Este espaço será atualizado conforme eu desenvolver novos projetos ao longo da graduação.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p data-i18n="footer.texto">© 2026 Rodolfo Cabral · Feito com HTML, CSS e JavaScript</p>
+    </footer>
+
+    <aside class="spotify-widget is-collapsed" id="spotify-widget" aria-label="Player do Spotify" data-i18n-aria="spotify.aria">
+        <button id="spotify-toggle" class="spotify-toggle" type="button" aria-expanded="false" aria-controls="spotify-player">🎧 Ouvir trilha sonora</button>
+        <div class="spotify-player" id="spotify-player">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1q7P0cOIQ5ihmVK1M13NJ5?utm_source=generator&theme=0&si=dc200fa7840b4d4a" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+    </aside>
+
+    <dialog class="modal-projeto" id="modal-projeto" aria-labelledby="modal-titulo" aria-describedby="modal-descricao">
+        <div class="modal-conteudo">
+            <button class="modal-fechar" id="fechar-modal" type="button" aria-label="Fechar janela" data-i18n-aria="modal.fechar">&times;</button>
+            <p class="modal-etiqueta" data-i18n="modal.etiqueta">Projeto acadêmico · 1º período</p>
+            <h2 id="modal-titulo">Detalhes do projeto</h2>
+            <p id="modal-descricao" class="modal-descricao"></p>
+            <div class="modal-contribuicao">
+                <h3 data-i18n="modal.part">Minha participação</h3>
+                <p id="modal-contribuicao-texto"></p>
+            </div>
+            <div class="modal-tecnologias-area">
+                <h3 data-i18n="modal.tec">Tecnologias e ferramentas</h3>
+                <ul id="modal-tecnologias"></ul>
+            </div>
+            <a id="modal-repositorio" class="modal-repositorio" href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer" data-i18n="modal.repo">Ver repositório no GitHub</a>
+        </div>
+    </dialog>
+</body>
+</html>

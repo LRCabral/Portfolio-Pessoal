@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Rodolfo Cabral, estudante de Ciência da Computação na CESAR School." data-i18n-content="desc.site">
+    <meta name="theme-color" content="#0D1117">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title data-i18n="titulo.sobre">Sobre | Rodolfo Cabral</title>
+</head>
+<body>
+    <a class="pular-conteudo" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+    <nav class="navegacao" aria-label="Navegação principal" data-i18n-aria="nav.label">
+        <ul class="menu">
+            <li><a href="index.html" data-i18n="nav.inicio">Início</a></li>
+            <li><a href="sobre.html" aria-current="page" data-i18n="nav.sobre">Sobre</a></li>
+            <li><a href="projetos.html" data-i18n="nav.projetos">Projetos</a></li>
+            <li><a href="contato.html" data-i18n="nav.contato">Contato</a></li>
+            <li class="menu-tema">
+                <label for="theme-select" class="sr-only" data-i18n="tema.label">Tema do site</label>
+                <select id="theme-select" class="seletor-tema">
+                    <option value="system" data-i18n="tema.system">Padrão do sistema</option>
+                    <option value="dark" data-i18n="tema.dark">Tema escuro</option>
+                    <option value="light" data-i18n="tema.light">Tema claro</option>
+                </select>
+            </li>
+            <li class="menu-tema">
+                <label for="lang-select" class="sr-only" data-i18n="idioma.label">Idioma do site</label>
+                <select id="lang-select" class="seletor-tema">
+                    <option value="pt">🇧🇷 Português</option>
+                    <option value="en">🇺🇸 English</option>
+                </select>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="cabecalho-pagina">
+        <h1 data-i18n="pg.sobre.titulo">Sobre Mim</h1>
+        <p data-i18n="pg.sobre.sub">Quem sou eu, o que estudo e o que me motiva.</p>
+    </header>
+
+    <main id="conteudo">
+        <section class="secao" aria-labelledby="bio-titulo">
+            <h2 class="sr-only" id="bio-titulo" data-i18n="sobre.bio">Apresentação</h2>
+            <div class="sobre-layout">
+                <img src="./assets/rodolfo.jpeg" alt="Foto de Rodolfo Cabral" data-i18n-alt="foto.alt" class="foto-sobre">
+                <div class="sobre-caixa">
+                    <p class="sobre-paragrafo" data-i18n="sobre.p1">Olá! Meu nome é Luiz Rodolfo Cabral e sou estudante de Ciência da Computação na CESAR School. Atualmente, estou cursando o primeiro período e desenvolvendo minha base em Python, JavaScript, HTML, CSS e Arduino. Tenho interesse em novas tecnologias e desenvolvimento de software, além de curiosidade por áreas como Cibersegurança e Machine Learning.</p>
+                    <p class="sobre-paragrafo" data-i18n="sobre.p2">Este portfólio reúne o que venho aprendendo nas aulas e nos projetos do curso, e será atualizado ao longo da minha jornada acadêmica e profissional.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" aria-labelledby="form-titulo">
+            <h2 class="titulo-secao" id="form-titulo" data-i18n="sobre.form">Formação</h2>
+            <div class="timeline-item">
+                <h3>CESAR School</h3>
+                <p class="timeline-sub" data-i18n="sobre.curso">Ciência da Computação</p>
+                <p class="timeline-status" data-i18n="sobre.status">Cursando o 1º período</p>
+            </div>
+        </section>
+
+        <section class="secao" aria-labelledby="skills-titulo">
+            <h2 class="titulo-secao" id="skills-titulo" data-i18n="sobre.skills">Conhecimentos e ferramentas</h2>
+            <div class="grade-cards">
+                <div class="card-info">
+                    <h3 data-i18n="sobre.lang">Linguagens</h3>
+                    <ul class="chips"><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+                </div>
+                <div class="card-info">
+                    <h3 data-i18n="sobre.hw">Hardware</h3>
+                    <ul class="chips"><li>Arduino</li></ul>
+                </div>
+                <div class="card-info">
+                    <h3 data-i18n="sobre.tools">Ferramentas</h3>
+                    <ul class="chips"><li>Visual Studio Code</li><li>GitHub</li><li>Bitsy</li></ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" aria-labelledby="int-titulo">
+            <h2 class="titulo-secao" id="int-titulo" data-i18n="sobre.int">Interesses</h2>
+            <div class="grade-cards">
+                <div class="card-info"><h3 data-i18n="int.1.t">Desenvolvimento de software</h3><p data-i18n="int.1.d">Transformar ideias em programas e sites que funcionam de verdade.</p></div>
+                <div class="card-info"><h3 data-i18n="int.2.t">Cibersegurança</h3><p data-i18n="int.2.d">Entender como sistemas são protegidos e como tentativas suspeitas podem ser detectadas.</p></div>
+                <div class="card-info"><h3 data-i18n="int.3.t">Machine Learning</h3><p data-i18n="int.3.d">Descobrir como computadores aprendem a partir de dados.</p></div>
+                <div class="card-info"><h3 data-i18n="int.4.t">Desenvolvimento de jogos</h3><p data-i18n="int.4.d">Aprender sobre game design, programação de jogos e como tornar a experiência ideal para os jogadores.</p></div>
+            </div>
+        </section>
+
+        <section class="secao" aria-labelledby="next-titulo">
+            <h2 class="titulo-secao" id="next-titulo" data-i18n="sobre.next">Próximos passos</h2>
+            <div class="sobre-caixa">
+                <p class="sobre-paragrafo" data-i18n="sobre.nextp">Aprofundar meus conhecimentos em Python e JavaScript, explorar cibersegurança e machine learning, trabalhar em novos projetos individuais para aprimorar minhas habilidades e continuar publicando projetos aqui.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p data-i18n="footer.texto">© 2026 Rodolfo Cabral · Feito com HTML, CSS e JavaScript</p>
+    </footer>
+
+    <aside class="spotify-widget is-collapsed" id="spotify-widget" aria-label="Player do Spotify" data-i18n-aria="spotify.aria">
+        <button id="spotify-toggle" class="spotify-toggle" type="button" aria-expanded="false" aria-controls="spotify-player">🎧 Ouvir trilha sonora</button>
+        <div class="spotify-player" id="spotify-player">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1q7P0cOIQ5ihmVK1M13NJ5?utm_source=generator&theme=0&si=dc200fa7840b4d4a" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+    </aside>
+</body>
+</html>

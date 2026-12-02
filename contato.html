@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Rodolfo Cabral, estudante de Ciência da Computação na CESAR School." data-i18n-content="desc.site">
+    <meta name="theme-color" content="#0D1117">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title data-i18n="titulo.contato">Contato | Rodolfo Cabral</title>
+</head>
+<body>
+    <a class="pular-conteudo" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+    <nav class="navegacao" aria-label="Navegação principal" data-i18n-aria="nav.label">
+        <ul class="menu">
+            <li><a href="index.html" data-i18n="nav.inicio">Início</a></li>
+            <li><a href="sobre.html" data-i18n="nav.sobre">Sobre</a></li>
+            <li><a href="projetos.html" data-i18n="nav.projetos">Projetos</a></li>
+            <li><a href="contato.html" aria-current="page" data-i18n="nav.contato">Contato</a></li>
+            <li class="menu-tema">
+                <label for="theme-select" class="sr-only" data-i18n="tema.label">Tema do site</label>
+                <select id="theme-select" class="seletor-tema">
+                    <option value="system" data-i18n="tema.system">Padrão do sistema</option>
+                    <option value="dark" data-i18n="tema.dark">Tema escuro</option>
+                    <option value="light" data-i18n="tema.light">Tema claro</option>
+                </select>
+            </li>
+            <li class="menu-tema">
+                <label for="lang-select" class="sr-only" data-i18n="idioma.label">Idioma do site</label>
+                <select id="lang-select" class="seletor-tema">
+                    <option value="pt">🇧🇷 Português</option>
+                    <option value="en">🇺🇸 English</option>
+                </select>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="cabecalho-pagina">
+        <h1 data-i18n="pg.contato.titulo">Contato</h1>
+        <p data-i18n="pg.contato.sub">Vamos conversar? Me encontre nas plataformas abaixo.</p>
+    </header>
+
+    <main id="conteudo">
+        <section class="secao" aria-labelledby="canais-titulo">
+            <h2 class="sr-only" id="canais-titulo" data-i18n="contato.canais">Canais de contato</h2>
+            <div class="sobre-caixa texto-centro">
+                <p class="sobre-paragrafo" data-i18n="contato.p">Quer conhecer mais sobre meus projetos ou entrar em contato? Me encontre nas plataformas abaixo! Entre em contato para trocarmos algumas ideias.</p>
+            </div>
+            <div class="grade-cards contato-cards">
+                <div class="card-info">
+                    <h3>LinkedIn</h3>
+                    <p data-i18n="contato.li.d">Para networking, oportunidades e acompanhar minha trajetória profissional.</p>
+                    <a href="https://www.linkedin.com/in/luiz-rodolfo-cabral/" target="_blank" rel="noopener noreferrer" class="contato-botao" data-i18n="contato.li.b">Abrir LinkedIn</a>
+                </div>
+                <div class="card-info">
+                    <h3>GitHub</h3>
+                    <p data-i18n="contato.gh.d">Para ver o código dos meus projetos e acompanhar o que estou construindo.</p>
+                    <a href="https://github.com/LRCabral" target="_blank" rel="noopener noreferrer" class="contato-botao" data-i18n="contato.gh.b">Abrir GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p data-i18n="footer.texto">© 2026 Rodolfo Cabral · Feito com HTML, CSS e JavaScript</p>
+    </footer>
+
+    <aside class="spotify-widget is-collapsed" id="spotify-widget" aria-label="Player do Spotify" data-i18n-aria="spotify.aria">
+        <button id="spotify-toggle" class="spotify-toggle" type="button" aria-expanded="false" aria-controls="spotify-player">🎧 Ouvir trilha sonora</button>
+        <div class="spotify-player" id="spotify-player">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1q7P0cOIQ5ihmVK1M13NJ5?utm_source=generator&theme=0&si=dc200fa7840b4d4a" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+    </aside>
+</body>
+</html>
